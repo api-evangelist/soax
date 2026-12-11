@@ -88,19 +88,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Soax Agentic Access](https://apis.io/agentic-access/soax/soax-agentic-access/)
+- [SOAX Agentic Access](https://apis.io/agentic-access/soax/soax-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
+- [CarriersResponse](https://apis.io/schemas/soax/soax-carriers-response/)
+- [CitiesResponse](https://apis.io/schemas/soax/soax-cities-response/)
+- [DetachIpRequest](https://apis.io/schemas/soax/soax-detach-ip-request/)
+- [EcommerceRequest](https://apis.io/schemas/soax/soax-ecommerce-request/)
+- [EcommerceResponse](https://apis.io/schemas/soax/soax-ecommerce-response/)
 - [SOAX Fetch Content Request](https://apis.io/schemas/soax/soax-fetch-request/)
+- [IpListResponse](https://apis.io/schemas/soax/soax-ip-list-response/)
+- [IpOperationResponse](https://apis.io/schemas/soax/soax-ip-operation-response/)
+- [IspsResponse](https://apis.io/schemas/soax/soax-isps-response/)
+- [RegionsResponse](https://apis.io/schemas/soax/soax-regions-response/)
+- [SerpRequest](https://apis.io/schemas/soax/soax-serp-request/)
+- [SerpResponse](https://apis.io/schemas/soax/soax-serp-response/)
+- [UpdateIpRequest](https://apis.io/schemas/soax/soax-update-ip-request/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Soax Fetch Request Structure](https://apis.io/json-structure/soax/soax-fetch-request-structure/)
+- [SOAX Fetch Request Structure](https://apis.io/json-structure/soax/soax-fetch-request-structure/)
 
 #### JSON-LD (1)
 
@@ -118,7 +130,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Soax Fetch Content Example](https://apis.io/examples/soax/soax-fetch-content-example/)
+- [SOAX Fetch Content Example](https://apis.io/examples/soax/soax-fetch-content-example/)
 
 #### Collections (6)
 
@@ -142,27 +154,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Soax Authentication](https://apis.io/security/soax/soax-authentication/)
-- [Soax Domain Security](https://apis.io/security/soax/soax-domain-security/)
-- [Soax Trust Center](https://apis.io/security/soax/soax-trust-center/)
+- [SOAX Authentication](https://apis.io/security/soax/soax-authentication/)
+- [SOAX Domain Security](https://apis.io/security/soax/soax-domain-security/)
+- [SOAX Trust Center](https://apis.io/security/soax/soax-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Soax Plans Pricing](https://apis.io/plans/soax/soax-plans-pricing/)
+- [SOAX Plans Pricing](https://apis.io/plans/soax/soax-plans-pricing/)
+- [SOAX Price Estimates](https://apis.io/plans/soax/soax-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Soax Rate Limits](https://apis.io/rate-limits/soax/soax-rate-limits/)
+- [SOAX Rate Limits](https://apis.io/rate-limits/soax/soax-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Soax Finops](https://apis.io/finops/soax/soax-finops/)
+- [SOAX Finops](https://apis.io/finops/soax/soax-finops/)
 
 ## Where to find this API
 
@@ -170,23 +183,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://soax.com/)
 - [Documentation](https://docs.soax.com/)
+- [Getting started](https://developers.soax.com/getting-started/what-is-soax)
+- [API reference](https://developers.soax.com/llms.txt)
 - [Pricing](https://soax.com/pricing)
+- [Support](https://soax.com/support)
 - [Blog](https://soax.com/blog/)
+- [Compliance](https://soax.com/trust)
+- [Terms of service](https://soax.com/legal/terms-of-use)
+- [Privacy policy](https://soax.com/legal/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 39.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 63.1 |
+| Contract quality | 69.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 39.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 24.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +216,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -211,8 +230,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/soax/](https://apis.io/providers/soax/).
 
