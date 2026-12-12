@@ -72,13 +72,20 @@ SOAX provides enterprise-grade proxy infrastructure and web data extraction APIs
 
 Everything profiled for SOAX is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/soax/](https://apis.io/providers/soax/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (12)
 
 - [SOAX Web Data API](https://apis.io/apis/soax/soax-web-data-api/) — The SOAX Web Data API extracts fully rendered HTML, screenshots, XHR responses, and structured data from any public website. It handles JavaScript…
 - [SOAX Ecommerce Data API](https://apis.io/apis/soax/soax-ecommerce-data-api/) — E-commerce pricing and inventory data
 - [SOAX Geo Targeting API](https://apis.io/apis/soax/soax-geo-targeting-api/) — Retrieve available cities, regions, carriers, and ISPs for proxy targeting
 - [SOAX IP Whitelist API](https://apis.io/apis/soax/soax-ip-whitelist-api/) — Manage whitelisted IP addresses for proxy authentication
 - [SOAX SERP Data API](https://apis.io/apis/soax/soax-serp-data-api/) — Search engine result page extraction
+- [SOAX Account API](https://apis.io/apis/soax/soax-account-api/) — The Account API from SOAX, for account.
+- [SOAX Analytics API](https://apis.io/apis/soax/soax-analytics-api/) — The Analytics API from SOAX, for analytics.
+- [SOAX API Keys API](https://apis.io/apis/soax/soax-api-keys-api/) — The API Keys API from SOAX, for api keys.
+- [SOAX Firewall API](https://apis.io/apis/soax/soax-firewall-api/) — The Firewall API from SOAX, for firewall.
+- [SOAX Locations API](https://apis.io/apis/soax/soax-locations-api/) — The Locations API from SOAX, for locations.
+- [SOAX Packages API](https://apis.io/apis/soax/soax-packages-api/) — The Packages API from SOAX, for packages.
+- [SOAX Stateful Sessions API](https://apis.io/apis/soax/soax-stateful-sessions-api/) — The Stateful Sessions API from SOAX, for stateful sessions.
 
 ### Published properties
 
@@ -90,10 +97,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [SOAX Agentic Access](https://apis.io/agentic-access/soax/soax-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
+- [UsageLogRequest](https://apis.io/schemas/soax/soax-app-interfaces-api-schemas-v1-analytics-usage-log-request/)
 - [CarriersResponse](https://apis.io/schemas/soax/soax-carriers-response/)
 - [CitiesResponse](https://apis.io/schemas/soax/soax-cities-response/)
 - [DetachIpRequest](https://apis.io/schemas/soax/soax-detach-ip-request/)
@@ -103,9 +111,14 @@ The data models the API reads and writes.
 - [IpListResponse](https://apis.io/schemas/soax/soax-ip-list-response/)
 - [IpOperationResponse](https://apis.io/schemas/soax/soax-ip-operation-response/)
 - [IspsResponse](https://apis.io/schemas/soax/soax-isps-response/)
+- [PackageCreateRequest](https://apis.io/schemas/soax/soax-package-create-request/)
+- [PackageDetailResponse](https://apis.io/schemas/soax/soax-package-detail-response/)
+- [PackageUpdateRequest](https://apis.io/schemas/soax/soax-package-update-request/)
+- [PackageWriteResponse](https://apis.io/schemas/soax/soax-package-write-response/)
 - [RegionsResponse](https://apis.io/schemas/soax/soax-regions-response/)
 - [SerpRequest](https://apis.io/schemas/soax/soax-serp-request/)
 - [SerpResponse](https://apis.io/schemas/soax/soax-serp-response/)
+- [StatefulSessionResponse](https://apis.io/schemas/soax/soax-stateful-session-response/)
 - [UpdateIpRequest](https://apis.io/schemas/soax/soax-update-ip-request/)
 
 #### JSON Structure (1)
@@ -142,6 +155,12 @@ Postman and Open Collection request collections.
 - [SOAX Proxy Management API](https://apis.io/collections/soax/open-soax-proxy-management-api/)
 - [SOAX Proxy Management Ecommerce Data SERP Data API](https://apis.io/collections/soax/open-soax-serp-data-api/)
 - [SOAX Proxy Management Ecommerce Data Web Data API](https://apis.io/collections/soax/open-soax-web-data-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SOAX Openapi Overlay](https://apis.io/overlays/soax/soax-openapi-overlay/)
 
 #### Governance rules (2)
 
